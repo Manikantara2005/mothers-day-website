@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Mother's Day ❤️</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Noto+Sans+Kannada:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(180deg, #ffd6e8, #ffeaf3, #fff5fa);
+            overflow-x: hidden;
+            color: #5b3b4b;
+        }
+
+        section {
+            min-height: 100vh;
+            padding: 40px 20px;
+            position: relative;
+        }
+
+        /* INTRO */
+        .hero {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: radial-gradient(circle at top, #ffe6f0, #ffd4e8, #fff0f6);
+            overflow: hidden;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            color: #d94f8a;
+            margin-bottom: 20px;
+            animation: fadeIn 2s ease;
+            text-shadow: 0 0 20px rgba(255, 255, 255, 0.9);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            line-height: 1.8;
+            color: #7a5264;
+            animation: fadeIn 3s ease;
+        }
+
+        .enter-btn {
+            margin-top: 40px;
+            padding: 16px 40px;
+            border: none;
+            border-radius: 50px;
+            background: #ff5c9f;
+            color: white;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: 0.4s;
+            box-shadow: 0 10px 30px rgba(255, 92, 159, 0.3);
+        }
+
+        .enter-btn:hover {
+            transform: scale(1.08);
+            background: #ff3b8a;
+        }
+
+        .music-btn {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 999;
+            background: white;
+            border: none;
+            padding: 12px 18px;
+            border-radius: 30px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        /* FLOATING HEARTS */
+        .heart {
+            position: absolute;
+            font-size: 22px;
+            animation: floatHeart 8s linear infinite;
+            opacity: 0.5;
+        }
+
+        @keyframes floatHeart {
+            0% {
+                transform: translateY(100vh) scale(0.5);
+                opacity: 0;
+            }
+
+            50% {
+                opacity: 0.7;
+            }
+
+            100% {
+                transform: translateY(-120vh) scale(1.2);
+                opacity: 0;
+            }
+        }
+
+        /* BALLOON SECTION */
+        .balloon-section {
+            background: linear-gradient(180deg, #fff5fa, #ffe4f1);
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .section-title {
+            font-size: 3rem;
+            margin-bottom: 40px;
+            color: #d84d89;
+        }
+
+        .balloon-container {
+            position: relative;
+            width: 100%;
+            height: 850px;
+        }
+
+        .balloon {
+            position: absolute;
+            width: 110px;
+            height: 140px;
+            background: linear-gradient(180deg, #ff7db7, #ff4e95);
+            border-radius: 50% 50% 45% 45%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.2rem;
+            font-weight: 600;
+            box-shadow: 0 12px 30px rgba(255, 78, 149, 0.25);
+            transition: 0.4s;
+            backdrop-filter: blur(10px);
+            animation: floatBalloon 6s ease-in-out infinite;
+        }
+
+        .balloon::after {
+            content: '';
+            position: absolute;
+            bottom: -100px;
+            width: 2px;
+            height: 100px;
+            background: #d39ab3;
+        }
+
+        .balloon:hover {
+            transform: scale(1.1);
+        }
+
+        @keyframes floatBalloon {
+
+            0%,
+            100% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-25px);
+            }
+        }
+
+        /* RANDOM POSITIONS */
+        .balloon:nth-child(1) {
+            top: 10%;
+            left: 5%;
+        }
+
+        .balloon:nth-child(2) {
+            top: 20%;
+            left: 18%;
+        }
+
+        .balloon:nth-child(3) {
+            top: 8%;
+            left: 32%;
+        }
+
+        .balloon:nth-child(4) {
+            top: 22%;
+            left: 48%;
+        }
+
+        .balloon:nth-child(5) {
+            top: 12%;
+            left: 65%;
+        }
+
+        .balloon:nth-child(6) {
+            top: 28%;
+            left: 80%;
+        }
+
+        .balloon:nth-child(7) {
+            top: 48%;
+            left: 8%;
+        }
+
+        .balloon:nth-child(8) {
+            top: 58%;
+            left: 24%;
+        }
+
+        .balloon:nth-child(9) {
+            top: 45%;
+            left: 42%;
+        }
+
+        .balloon:nth-child(10) {
+            top: 60%;
+            left: 60%;
+        }
+
+        .balloon:nth-child(11) {
+            top: 48%;
+            left: 76%;
+        }
+
+        .balloon:nth-child(12) {
+            top: 72%;
+            left: 40%;
+        }
+
+        /* IMAGE POPUP */
+        .popup {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+            padding: 20px;
+        }
+
+        .popup img {
+            max-width: 90%;
+            max-height: 90%;
+            border-radius: 25px;
+            border: 6px solid white;
+            box-shadow: 0 0 40px rgba(255, 255, 255, 0.4);
+        }
+
+        .popup.active {
+            display: flex;
+        }
+
+        /* HEART SECTION */
+        .hearts-section {
+            background: linear-gradient(180deg, #ffe4f1, #fff0f8);
+            text-align: center;
+        }
+
+        .heart-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: auto;
+            padding-top: 50px;
+        }
+
+        .heart-card {
+            background: rgba(255, 255, 255, 0.35);
+            backdrop-filter: blur(15px);
+            padding: 30px 20px;
+            border-radius: 30px;
+            box-shadow: 0 10px 40px rgba(255, 105, 180, 0.15);
+            cursor: pointer;
+            transition: 0.4s;
+        }
+
+        .heart-card:hover {
+            transform: translateY(-10px) scale(1.03);
+        }
+
+        .heart-card h2 {
+            font-size: 2rem;
+            margin-bottom: 15px;
+            color: #ff4d94;
+        }
+
+        .heart-card p {
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+
+        /* MESSAGE MODAL */
+        .message-modal {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.75);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            z-index: 2000;
+        }
+
+        .message-content {
+            background: linear-gradient(180deg, #fff, #ffe8f3);
+            max-width: 700px;
+            width: 100%;
+            padding: 35px;
+            border-radius: 35px;
+            text-align: center;
+            position: relative;
+            animation: fadeIn 0.5s ease;
+        }
+
+        .message-content img {
+            width: 220px;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .message-content h3 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: #d84d89;
+        }
+
+        .message-content p {
+            font-family: 'Noto Sans Kannada', sans-serif;
+            font-size: 1.05rem;
+            line-height: 2;
+            color: #5a4250;
+            text-align: left;
+        }
+
+        .close-btn {
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            font-size: 2rem;
+            cursor: pointer;
+            color: #ff4d94;
+        }
+
+        /* FINAL SECTION */
+        .final-section {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(180deg, #fff0f7, #ffdce9);
+        }
+
+        .final-section h1 {
+            font-size: 4rem;
+            color: #ff4d94;
+            margin-bottom: 20px;
+            text-shadow: 0 0 25px rgba(255, 255, 255, 0.8);
+        }
+
+        .final-section p {
+            font-size: 1.3rem;
+            max-width: 700px;
+            line-height: 2;
+            color: #704d5d;
+        }
+
+        .glow-hearts {
+            font-size: 3rem;
+            margin-top: 30px;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.15);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media(max-width:768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .section-title {
+                font-size: 2.2rem;
+            }
+
+            .final-section h1 {
+                font-size: 2.5rem;
+            }
+
+            .balloon {
+                width: 90px;
+                height: 120px;
+                font-size: 1rem;
+            }
+
+            .balloon-container {
+                height: 1000px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+
+
+    <!-- HERO -->
+    <section class="hero">
+
+        <div class="heart" style="left:10%;animation-delay:0s;">❤️</div>
+        <div class="heart" style="left:25%;animation-delay:2s;">💖</div>
+        <div class="heart" style="left:40%;animation-delay:4s;">🌸</div>
+        <div class="heart" style="left:55%;animation-delay:1s;">❤️</div>
+        <div class="heart" style="left:70%;animation-delay:3s;">💗</div>
+        <div class="heart" style="left:85%;animation-delay:5s;">🌸</div>
+
+        <h1>Happy Mother's Day ❤️</h1>
+        <p>
+            To the women who filled our lives with love, strength, care and endless warmth. <br>
+            Every smile, every sacrifice and every hug became a memory we carry forever.
+        </p>
+
+        <button class="enter-btn" onclick="document.getElementById('balloons').scrollIntoView()">
+            Enter Memories ❤️
+        </button>
+
+    </section>
+
+    <!-- BALLOONS -->
+    <section class="balloon-section" id="balloons">
+        <h2 class="section-title">Floating Memories 🎈</h2>
+
+        <div class="balloon-container">
+            <div class="balloon" onclick="openPopup('1.jpeg')">1</div>
+            <div class="balloon" onclick="openPopup('2.jpeg')">2</div>
+            <div class="balloon" onclick="openPopup('3.jpeg')">3</div>
+            <div class="balloon" onclick="openPopup('4.jpeg')">4</div>
+            <div class="balloon" onclick="openPopup('5.jpeg')">5</div>
+            <div class="balloon" onclick="openPopup('6.jpeg')">6</div>
+            <div class="balloon" onclick="openPopup('7.jpeg')">7</div>
+            <div class="balloon" onclick="openPopup('8.jpeg')">8</div>
+            <div class="balloon" onclick="openPopup('9.jpeg')">9</div>
+            <div class="balloon" onclick="openPopup('10.jpeg')">10</div>
+            <div class="balloon" onclick="openPopup('11.jpeg')">11</div>
+            <div class="balloon" onclick="openPopup('12.jpeg')">12</div>
+        </div>
+    </section>
+
+    <!-- HEART SECTION -->
+    <section class="hearts-section">
+        <h2 class="section-title">For The Beautiful Mothers ❤️</h2>
+
+        <div class="heart-grid">
+
+            <div class="heart-card" onclick="openMessage('lakshmi')">
+                <h2>❤️</h2>
+                <p>Lakshmi Bai</p>
+            </div>
+
+            <div class="heart-card" onclick="openMessage('annapoorna')">
+                <h2>❤️</h2>
+                <p>Annapoorna</p>
+            </div>
+
+            <div class="heart-card" onclick="openMessage('mahadevi')">
+                <h2>❤️</h2>
+                <p>Mahadevi</p>
+            </div>
+
+            <div class="heart-card" onclick="openMessage('padma')">
+                <h2>❤️</h2>
+                <p>Padma</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FINAL -->
+    <section class="final-section">
+        <h1>Thanks For Being The Best Mothers in our Life ❤️</h1>
+        <p>
+            No matter how old we grow, we remain children in your love. <br>
+            Thank you for every sacrifice, every smile and every moment of care.
+        </p>
+
+        <div class="glow-hearts">💖 ❤️ 💖</div>
+    </section>
+
+    <!-- IMAGE POPUP -->
+    <div class="popup" id="popup" onclick="closePopup()">
+        <img id="popupImage" src="">
+    </div>
+
+    <!-- MESSAGE MODAL -->
+    <div class="message-modal" id="messageModal">
+        <div class="message-content">
+            <span class="close-btn" onclick="closeMessage()">×</span>
+            <img id="messageImage" src="">
+            <h3 id="messageTitle"></h3>
+            <p id="messageText"></p>
+        </div>
+    </div>
+
+    <script>
+
+        function openPopup(image) {
+            document.getElementById('popup').classList.add('active');
+            document.getElementById('popupImage').src = image;
+        }
+
+        function closePopup() {
+            document.getElementById('popup').classList.remove('active');
+        }
+
+        const messages = {
+            lakshmi: {
+                image: '12.jpeg',
+                title: 'Lakshmi Bai ❤️',
+                text: `ನಮ್ಮ ಮನೆಯ ಶಾಂತಿಯ ರೂಪ. ನಿಮ್ಮ ಸಿಹಿ ಮಾತು, ಮೃದು ಸ್ವಭಾವ ಮತ್ತು ಎಲ್ಲರನ್ನೂ ಪ್ರೀತಿಯಿಂದ ನೋಡಿಕೊಳ್ಳುವ ಗುಣ ತುಂಬಾ ವಿಶೇಷ. ಯಾರೇ ಏನು ಹೇಳಿದರೂ ಮನಸಾರೆ ಮಾಡುವ ನಿಮ್ಮ ಸಹಾಯ ಮನೋಭಾವ ಎಲ್ಲರಿಗೂ ಮಾದರಿ. ತಾಯಂದಿರ ದಿನದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು. ❤️`
+            },
+
+            annapoorna: {
+                image: '4.jpeg',
+                title: 'Annapoorna ❤️',
+                text: `ಪ್ರಿಯ ಅಮ್ಮಾ,
+ನಿಮ್ಮ ಧೈರ್ಯ, ಜವಾಬ್ದಾರಿ ಮತ್ತು ಕುಟುಂಬದ ಮೇಲಿನ ಕಾಳಜಿ ನಮ್ಮೆಲ್ಲರಿಗೂ ದೊಡ್ಡ ಆಶ್ರಯ. ಎಲ್ಲರಿಗೂ ಒಳ್ಳೆಯದನ್ನೇ ಮಾಡುವ ನಿಮ್ಮ ಮನಸ್ಸು ಮತ್ತು ಬೇಕಾದಾಗ ಮನೆಯ ಜವಾಬ್ದಾರಿಯನ್ನು ಮುನ್ನಡೆಸುವ ನಿಮ್ಮ ಶಕ್ತಿ ನಿಜಕ್ಕೂ ಅದ್ಭುತ. ಗೌರವ ಮತ್ತು ಸ್ವಾಭಿಮಾನಕ್ಕೆ ನೀವು ನೀಡುವ ಮಹತ್ವ ನಮಗೆ ಜೀವನ ಪಾಠವಾಗಿದೆ. ನಿಮ್ಮನ್ನು ಎಲ್ಲರೂ ಪ್ರೀತಿಸುವುದು ನಿಮ್ಮ ಒಳ್ಳೆಯ ಹೃದಯದ ಕಾರಣ.
+ತಾಯಂದಿರ ದಿನದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು ಅಮ್ಮಾ. ❤️`
+            },
+
+            mahadevi: {
+                image: '11.jpeg',
+                title: 'Mahadevi ❤️',
+                text: `ಪ್ರಿಯ ಚಿಕ್ಕಮ್ಮಾ,
+ನಿಮ್ಮ ಶಾಂತ ಸ್ವಭಾವ, ಮಧುರ ಮಾತು ಮತ್ತು ಒಳ್ಳೆಯ ಹೃದಯ ಎಲ್ಲರ ಮನಸ್ಸನ್ನೂ ಗೆಲ್ಲುತ್ತದೆ. ಮನೆಯ ಎಲ್ಲ ಕೆಲಸಗಳನ್ನು ಯಾರೂ ಹೇಳದೇ ಪ್ರೀತಿಯಿಂದ ಮಾಡುವ ನಿಮ್ಮ ಪರಿಶ್ರಮ ನಿಜಕ್ಕೂ ಅಪಾರ. ಅಡುಗೆ, ಸ್ವಚ್ಛತೆ, ಎಲ್ಲರ ಕಾಳಜಿ ಎಲ್ಲವನ್ನೂ ನೀವು ನಿಸ್ವಾರ್ಥವಾಗಿ ನೋಡಿಕೊಳ್ಳುತ್ತೀರಿ. ನಿಮ್ಮ ಸರಳತೆ ಮತ್ತು ನಿರಪರಾಧ ಮನಸ್ಸಿನ ಕಾರಣ ಎಲ್ಲರೂ ನಿಮ್ಮನ್ನು ತುಂಬಾ ಪ್ರೀತಿಸುತ್ತಾರೆ.
+ತಾಯಂದಿರ ದಿನದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು ಚಿಕ್ಕಮ್ಮಾ. ❤️`
+            },
+
+            padma: {
+                image: '10.jpeg',
+                title: 'Padma ❤️',
+                text: `ಪ್ರಿಯ ಚಿಕ್ಕಮ್ಮಾ,
+ನಿಮ್ಮ ಹೃದಯ ತುಂಬಾ ಮಧುರವಾದುದು, ಆದರೆ ಮಾತಿನಲ್ಲಿ ಇರುವ ಗಟ್ಟಿತನ ನಮ್ಮನ್ನು ಸರಿಯಾದ ದಾರಿಗೆ ನಡೆಸುತ್ತದೆ. ನೀವು ಮನಸಾರೆ ನಗುವ ರೀತಿಯೂ, ಅರ್ಥಪೂರ್ಣವಾಗಿ ಬೈಯುವ ರೀತಿಯೂ ನಿಮ್ಮ ವಿಶೇಷತೆ. ನಮ್ಮ ಜೊತೆ ಸ್ನೇಹಿತೆಯಂತೆ ಸಮಯ ಕಳೆಯುವ ನಿಮ್ಮ ಸ್ವಭಾವ ನಿಮಗೆ ಮನೆಯಲ್ಲಿನ ಎಲ್ಲ ಅಮ್ಮಂದಿರಿಗಿಂತ ವಿಭಿನ್ನ ಸ್ಥಾನ ನೀಡಿದೆ. ನಿಮ್ಮ ಪ್ರೀತಿ ಮತ್ತು ಕಾಳಜಿ ಸದಾ ನಮ್ಮ ಜೊತೆ ಇರುತ್ತದೆ.
+ತಾಯಂದಿರ ದಿನದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು ಚಿಕ್ಕಮ್ಮಾ. ❤️`
+            }
+        };
+
+        function openMessage(person) {
+            const data = messages[person];
+
+            document.getElementById('messageModal').style.display = 'flex';
+            document.getElementById('messageImage').src = data.image;
+            document.getElementById('messageTitle').innerText = data.title;
+            document.getElementById('messageText').innerText = data.text;
+        }
+
+        function closeMessage() {
+            document.getElementById('messageModal').style.display = 'none';
+        }
+    </script>
+
+</body>
+
+</html>
